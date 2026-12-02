@@ -1,0 +1,23 @@
+
+---
+
+### File 2: `.gitignore`
+```gitignore
+__pycache__/
+*.pyc
+*.o
+*.out
+chimera_v55
+chimera_v56
+chimera_v56_asan
+shkem_v6
+shkem_v6_asan
+shsig_v4
+shsig_v4_asan
+chimera_qg_slh
+chimera_qg_asan
+*.aux
+*.log
+*.toc
+*.fls
+*.fdb_latexmk
